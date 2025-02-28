@@ -1,0 +1,9 @@
+{
+  "dataset_size": 198,
+  "test_set_size": 40,
+  "vader_test_accuracy": 0.825,
+  "ml_test_accuracy": 0.5,
+  "ml_cv5_accuracy_mean": 0.5909,
+  "ml_cv5_accuracy_std": 0.04,
+  "winner": "VADER"
+}
