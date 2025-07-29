@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+
+# Trained models and raw data dumps
+models/*.pkl
+data/raw/
+
+# Logs
+logs/
+*.log
+
+# Airflow runtime files
+airflow.db
+airflow-webserver.pid
+standalone_admin_password.txt
+webserver_config.py
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
